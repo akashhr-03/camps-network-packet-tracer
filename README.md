@@ -74,7 +74,7 @@ Multi-zone campus network designed in Cisco Packet Tracer with VLANs, OSPF, DHCP
 Open a PC, go to Desktop, then Command Prompt, and ping a server. It should reply only if that department is listed above. For example, a CS Student can reach the Student Server but not the Exam Server.
 ## Project Files
 
-- [Download Packet Tracer Project](./College%20Project (2).pkt)
+- [Download Packet Tracer Project](./College%20Project(2).pkt)
 - [View Project Documentation](./College%20Project%20Documentation.docx)
 
 
